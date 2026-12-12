@@ -1,0 +1,15 @@
+C:\Users\Welcome\Downloads\Completed_Module_Assignment\Completed_Module_Assignment\Module2_LINQ_Analytics\bin\Debug\net8.0\LinqAnalytics.exe
+C:\Users\Welcome\Downloads\Completed_Module_Assignment\Completed_Module_Assignment\Module2_LINQ_Analytics\bin\Debug\net8.0\LinqAnalytics.deps.json
+C:\Users\Welcome\Downloads\Completed_Module_Assignment\Completed_Module_Assignment\Module2_LINQ_Analytics\bin\Debug\net8.0\LinqAnalytics.runtimeconfig.json
+C:\Users\Welcome\Downloads\Completed_Module_Assignment\Completed_Module_Assignment\Module2_LINQ_Analytics\bin\Debug\net8.0\LinqAnalytics.dll
+C:\Users\Welcome\Downloads\Completed_Module_Assignment\Completed_Module_Assignment\Module2_LINQ_Analytics\bin\Debug\net8.0\LinqAnalytics.pdb
+C:\Users\Welcome\Downloads\Completed_Module_Assignment\Completed_Module_Assignment\Module2_LINQ_Analytics\obj\Debug\net8.0\LinqAnalytics.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Welcome\Downloads\Completed_Module_Assignment\Completed_Module_Assignment\Module2_LINQ_Analytics\obj\Debug\net8.0\LinqAnalytics.AssemblyInfoInputs.cache
+C:\Users\Welcome\Downloads\Completed_Module_Assignment\Completed_Module_Assignment\Module2_LINQ_Analytics\obj\Debug\net8.0\LinqAnalytics.AssemblyInfo.cs
+C:\Users\Welcome\Downloads\Completed_Module_Assignment\Completed_Module_Assignment\Module2_LINQ_Analytics\obj\Debug\net8.0\LinqAnalytics.csproj.CoreCompileInputs.cache
+C:\Users\Welcome\Downloads\Completed_Module_Assignment\Completed_Module_Assignment\Module2_LINQ_Analytics\obj\Debug\net8.0\LinqAnalytics.dll
+C:\Users\Welcome\Downloads\Completed_Module_Assignment\Completed_Module_Assignment\Module2_LINQ_Analytics\obj\Debug\net8.0\refint\LinqAnalytics.dll
+C:\Users\Welcome\Downloads\Completed_Module_Assignment\Completed_Module_Assignment\Module2_LINQ_Analytics\obj\Debug\net8.0\LinqAnalytics.pdb
+C:\Users\Welcome\Downloads\Completed_Module_Assignment\Completed_Module_Assignment\Module2_LINQ_Analytics\obj\Debug\net8.0\LinqAnalytics.genruntimeconfig.cache
+C:\Users\Welcome\Downloads\Completed_Module_Assignment\Completed_Module_Assignment\Module2_LINQ_Analytics\obj\Debug\net8.0\ref\LinqAnalytics.dll
+C:\Users\Welcome\Downloads\Completed_Module_Assignment\Completed_Module_Assignment\Module2_LINQ_Analytics\obj\Debug\net8.0\LinqAnal.841C6557.Up2Date
